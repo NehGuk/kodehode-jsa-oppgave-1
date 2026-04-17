@@ -1,6 +1,6 @@
 # Javascript Advanced Oppgave 1
 
-[Deployed at Netlify](https://js-a-oppgave-1.netlify.app)
+[Deployed at Netlify](https://kodehode-jsa-oppgave-1.netlify.app)
 
 ## Create a movable object
 
