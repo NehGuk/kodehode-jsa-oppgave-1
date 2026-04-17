@@ -26,8 +26,8 @@ function moveObjectWithArrows(direction) {
 }
 
 function moveObjectOnClick(position) {
-  obj1.style.top = position.clientY - obj1.clientHeight / 2 + "px"
-  obj1.style.left = position.clientX - obj1.clientWidth / 2 + "px"
+  x = position.clientX - maxX / 2
+  y = position.clientY - maxY / 2
+  obj1.style.top = `calc(50% - 3.5rem + ${y}px)`
+  obj1.style.left = `calc(50% - 3.5rem + ${x}px)`
 }
-
-// find a way to update the positioning of the element, so mouse moves and click moves are in sync
